@@ -1,0 +1,5 @@
+Now write bill.py following the design exactly, so these tests pass.
+- Python 3, standard library only.
+- Expense is a dataclass that validates its data in __post_init__.
+- Don't change the tests.
+- At the end, an if __name__ == "__main__": block with an example of four friends.

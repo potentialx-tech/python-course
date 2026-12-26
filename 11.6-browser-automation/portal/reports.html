@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Reports portal · Reports</title>
+</head>
+<body>
+  <h1>Reports</h1>
+  <p id="loading">Loading…</p>
+  <div id="area"></div>
+  <script>
+    const ORDERS = {
+      october: [["1041", "Anna Taylor", "delivered"], ["1042", "Brian Davis", "delivered"],
+                ["1043", "Carla Reed", "in transit"]],
+      november: [["1101", "David Moore", "delivered"], ["1102", "Ellen Carter", "in transit"]],
+    };
+    // The form shows up late on purpose, like on a slow portal
+    setTimeout(() => {
+      document.getElementById("loading").remove();
+      document.getElementById("area").innerHTML = `
+        <label>Month <select id="month">
+          <option value="october">October</option>
+          <option value="november">November</option>
+        </select></label>
+        <button id="download">Download report</button>`;
+      document.getElementById("download").addEventListener("click", () => {
+        const month = document.getElementById("month").value;
+        const rows = [["order", "customer", "status"], ...ORDERS[month]];
+        const csv = rows.map((r) => r.join(",")).join("\n") + "\n";
+        const link = document.createElement("a");
+        link.href = URL.createObjectURL(new Blob([csv], {type: "text/csv"}));
+        link.download = `report-${month}.csv`;
+        link.click();
+      });
+    }, 800);
+  </script>
+</body>
+</html>

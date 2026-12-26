@@ -1,0 +1,15 @@
+{
+  "week": "2026-06-22",
+  "last_week_total": 41200,
+  "sales": [
+    {"branch": "Downtown", "product": "Coffee", "units": 160, "price": 45},
+    {"branch": "Downtown", "product": "Bread", "units": 230, "price": 18},
+    {"branch": "Downtown", "product": "Cake", "units": 10, "price": 320},
+    {"branch": "North", "product": "Coffee", "units": 205, "price": 45},
+    {"branch": "North", "product": "Bread", "units": 290, "price": 18},
+    {"branch": "North", "product": "Cake", "units": 14, "price": 320},
+    {"branch": "South", "product": "Coffee", "units": 128, "price": 45},
+    {"branch": "South", "product": "Bread", "units": 186, "price": 18},
+    {"branch": "South", "product": "Cake", "units": 8, "price": 320}
+  ]
+}

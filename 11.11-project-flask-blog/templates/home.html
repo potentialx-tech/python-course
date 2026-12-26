@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>My blog</h1>
+{% for post in posts %}
+{% set link = url_for('view', post_id=post.id) %}
+<p><a href="{{ link }}">{{ post.title }}</a></p>
+{% else %}
+<p>No posts yet.</p>
+{% endfor %}
+{% endblock %}

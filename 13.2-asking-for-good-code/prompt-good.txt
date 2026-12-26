@@ -1,0 +1,18 @@
+I'm writing a program in Python 3, using only the standard library.
+Users type their phone number however they like, and I need to store them all the same way.
+
+Write the function normalize_phone(text: str) -> str.
+- A valid phone number has 10 digits.
+- Ignore spaces, dashes, dots, and parentheses.
+- If it starts with +1 or 1 and that leaves 11 digits, drop the 1.
+- Return the number like this: "(555) 123-4567".
+- If there's no valid number left, raise ValueError with a clear message.
+
+Examples:
+"555-123-4567"      -> "(555) 123-4567"
+"555.123.4567"      -> "(555) 123-4567"
+"+1 (555) 123-4567" -> "(555) 123-4567"
+"1234"              -> ValueError
+
+Also write the tests with pytest, in a separate file, test_phones.py.
+Before the code, tell me in one or two sentences what you're going to do.

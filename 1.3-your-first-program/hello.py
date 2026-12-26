@@ -1,0 +1,5 @@
+print("Hello, world")
+print("I'm learning Python")
+print(2 + 3)
+print("2 + 3")
+print("I can code now!")

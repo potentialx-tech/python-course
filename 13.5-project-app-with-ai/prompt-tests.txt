@@ -1,0 +1,6 @@
+Here's the design for a small Python 3 program (it's below).
+Do NOT write the program yet. Just suggest pytest tests for the four functions,
+in a file called test_bill.py that imports from bill.py.
+Include normal cases, edge cases, and the errors the design asks for.
+
+<paste design.md here>

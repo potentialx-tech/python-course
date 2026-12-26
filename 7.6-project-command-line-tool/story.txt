@@ -1,0 +1,6 @@
+Once upon a time, a kitten wanted to learn Python.
+Every night, the kitten read a chapter of the course.
+It read about lists, about functions and about modules.
+One night, the kitten wrote its first program:
+a program that counted the words in a story.
+And the story it counted was this one, the story of the kitten.
